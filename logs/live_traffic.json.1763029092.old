@@ -1,0 +1,50 @@
+{"timestamp": 1763029083.202718, "src_ip": "127.0.0.1", "dest_ip": "127.0.0.1", "protocol": "TCP", "length": 56, "type": "Normal", "isMalicious": false}
+{"timestamp": 1763029083.202766, "src_ip": "127.0.0.1", "dest_ip": "127.0.0.1", "protocol": "TCP", "length": 44, "type": "Other", "isMalicious": true}
+{"timestamp": 1763029083.216987, "src_ip": "127.0.0.1", "dest_ip": "127.0.0.1", "protocol": "TCP", "length": 56, "type": "DDoS", "isMalicious": true}
+{"timestamp": 1763029083.217014, "src_ip": "127.0.0.1", "dest_ip": "127.0.0.1", "protocol": "TCP", "length": 44, "type": "Normal", "isMalicious": false}
+{"timestamp": 1763029083.731833, "src_ip": "127.0.0.1", "dest_ip": "127.0.0.1", "protocol": "TCP", "length": 56, "type": "Normal", "isMalicious": false}
+{"timestamp": 1763029083.731874, "src_ip": "127.0.0.1", "dest_ip": "127.0.0.1", "protocol": "TCP", "length": 44, "type": "Other", "isMalicious": true}
+{"timestamp": 1763029084.233564, "src_ip": "127.0.0.1", "dest_ip": "127.0.0.1", "protocol": "TCP", "length": 56, "type": "Normal", "isMalicious": false}
+{"timestamp": 1763029084.233591, "src_ip": "127.0.0.1", "dest_ip": "127.0.0.1", "protocol": "TCP", "length": 44, "type": "Normal", "isMalicious": false}
+{"timestamp": 1763029084.735972, "src_ip": "127.0.0.1", "dest_ip": "127.0.0.1", "protocol": "TCP", "length": 56, "type": "Normal", "isMalicious": false}
+{"timestamp": 1763029084.736012, "src_ip": "127.0.0.1", "dest_ip": "127.0.0.1", "protocol": "TCP", "length": 44, "type": "Other", "isMalicious": true}
+{"timestamp": 1763029084.909266, "src_ip": "127.0.0.1", "dest_ip": "127.0.0.1", "protocol": "TCP", "length": 102, "type": "Malware", "isMalicious": true}
+{"timestamp": 1763029084.909306, "src_ip": "127.0.0.1", "dest_ip": "127.0.0.1", "protocol": "TCP", "length": 44, "type": "Normal", "isMalicious": false}
+{"timestamp": 1763029084.909652, "src_ip": "127.0.0.1", "dest_ip": "127.0.0.1", "protocol": "TCP", "length": 110, "type": "Normal", "isMalicious": false}
+{"timestamp": 1763029084.909681, "src_ip": "127.0.0.1", "dest_ip": "127.0.0.1", "protocol": "TCP", "length": 44, "type": "Normal", "isMalicious": false}
+{"timestamp": 1763029084.909913, "src_ip": "127.0.0.1", "dest_ip": "127.0.0.1", "protocol": "TCP", "length": 61, "type": "Normal", "isMalicious": false}
+{"timestamp": 1763029084.909937, "src_ip": "127.0.0.1", "dest_ip": "127.0.0.1", "protocol": "TCP", "length": 44, "type": "Malware", "isMalicious": true}
+{"timestamp": 1763029086.21596, "src_ip": "127.0.0.1", "dest_ip": "127.0.0.1", "protocol": "TCP", "length": 56, "type": "Port Scan", "isMalicious": true}
+{"timestamp": 1763029086.21601, "src_ip": "127.0.0.1", "dest_ip": "127.0.0.1", "protocol": "TCP", "length": 44, "type": "Malware", "isMalicious": true}
+{"timestamp": 1763029086.730564, "src_ip": "127.0.0.1", "dest_ip": "127.0.0.1", "protocol": "TCP", "length": 56, "type": "DDoS", "isMalicious": true}
+{"timestamp": 1763029086.73059, "src_ip": "127.0.0.1", "dest_ip": "127.0.0.1", "protocol": "TCP", "length": 44, "type": "Malware", "isMalicious": true}
+{"timestamp": 1763029086.79243, "src_ip": "127.0.0.1", "dest_ip": "127.0.0.1", "protocol": "TCP", "length": 56, "type": "Malware", "isMalicious": true}
+{"timestamp": 1763029086.79244, "src_ip": "127.0.0.1", "dest_ip": "127.0.0.1", "protocol": "TCP", "length": 44, "type": "Port Scan", "isMalicious": true}
+{"timestamp": 1763029087.242618, "src_ip": "127.0.0.1", "dest_ip": "127.0.0.1", "protocol": "TCP", "length": 56, "type": "DDoS", "isMalicious": true}
+{"timestamp": 1763029087.242637, "src_ip": "127.0.0.1", "dest_ip": "127.0.0.1", "protocol": "TCP", "length": 44, "type": "Normal", "isMalicious": false}
+{"timestamp": 1763029087.304838, "src_ip": "127.0.0.1", "dest_ip": "127.0.0.1", "protocol": "TCP", "length": 56, "type": "Normal", "isMalicious": false}
+{"timestamp": 1763029087.304876, "src_ip": "127.0.0.1", "dest_ip": "127.0.0.1", "protocol": "TCP", "length": 44, "type": "Normal", "isMalicious": false}
+{"timestamp": 1763029087.754893, "src_ip": "127.0.0.1", "dest_ip": "127.0.0.1", "protocol": "TCP", "length": 56, "type": "Normal", "isMalicious": false}
+{"timestamp": 1763029087.754916, "src_ip": "127.0.0.1", "dest_ip": "127.0.0.1", "protocol": "TCP", "length": 44, "type": "Normal", "isMalicious": false}
+{"timestamp": 1763029087.817827, "src_ip": "127.0.0.1", "dest_ip": "127.0.0.1", "protocol": "TCP", "length": 56, "type": "Normal", "isMalicious": false}
+{"timestamp": 1763029087.817858, "src_ip": "127.0.0.1", "dest_ip": "127.0.0.1", "protocol": "TCP", "length": 44, "type": "Normal", "isMalicious": false}
+{"timestamp": 1763029088.258093, "src_ip": "127.0.0.1", "dest_ip": "127.0.0.1", "protocol": "TCP", "length": 56, "type": "DDoS", "isMalicious": true}
+{"timestamp": 1763029088.258116, "src_ip": "127.0.0.1", "dest_ip": "127.0.0.1", "protocol": "TCP", "length": 44, "type": "Malware", "isMalicious": true}
+{"timestamp": 1763029088.321205, "src_ip": "127.0.0.1", "dest_ip": "127.0.0.1", "protocol": "TCP", "length": 56, "type": "Malware", "isMalicious": true}
+{"timestamp": 1763029088.321228, "src_ip": "127.0.0.1", "dest_ip": "127.0.0.1", "protocol": "TCP", "length": 44, "type": "Port Scan", "isMalicious": true}
+{"timestamp": 1763029088.821455, "src_ip": "127.0.0.1", "dest_ip": "127.0.0.1", "protocol": "TCP", "length": 56, "type": "Normal", "isMalicious": false}
+{"timestamp": 1763029088.821481, "src_ip": "127.0.0.1", "dest_ip": "127.0.0.1", "protocol": "TCP", "length": 44, "type": "Normal", "isMalicious": false}
+{"timestamp": 1763029091.26438, "src_ip": "127.0.0.1", "dest_ip": "127.0.0.1", "protocol": "TCP", "length": 56, "type": "Normal", "isMalicious": false}
+{"timestamp": 1763029091.264422, "src_ip": "127.0.0.1", "dest_ip": "127.0.0.1", "protocol": "TCP", "length": 44, "type": "DDoS", "isMalicious": true}
+{"timestamp": 1763029091.764399, "src_ip": "127.0.0.1", "dest_ip": "127.0.0.1", "protocol": "TCP", "length": 56, "type": "Normal", "isMalicious": false}
+{"timestamp": 1763029091.764418, "src_ip": "127.0.0.1", "dest_ip": "127.0.0.1", "protocol": "TCP", "length": 44, "type": "DDoS", "isMalicious": true}
+{"timestamp": 1763029091.842533, "src_ip": "127.0.0.1", "dest_ip": "127.0.0.1", "protocol": "TCP", "length": 56, "type": "Port Scan", "isMalicious": true}
+{"timestamp": 1763029091.842545, "src_ip": "127.0.0.1", "dest_ip": "127.0.0.1", "protocol": "TCP", "length": 44, "type": "Normal", "isMalicious": false}
+{"timestamp": 1763029092.275684, "src_ip": "127.0.0.1", "dest_ip": "127.0.0.1", "protocol": "TCP", "length": 56, "type": "Other", "isMalicious": true}
+{"timestamp": 1763029092.275704, "src_ip": "127.0.0.1", "dest_ip": "127.0.0.1", "protocol": "TCP", "length": 44, "type": "Normal", "isMalicious": false}
+{"timestamp": 1763029092.352587, "src_ip": "127.0.0.1", "dest_ip": "127.0.0.1", "protocol": "TCP", "length": 56, "type": "DDoS", "isMalicious": true}
+{"timestamp": 1763029092.352605, "src_ip": "127.0.0.1", "dest_ip": "127.0.0.1", "protocol": "TCP", "length": 44, "type": "Normal", "isMalicious": false}
+{"timestamp": 1763029092.790254, "src_ip": "127.0.0.1", "dest_ip": "127.0.0.1", "protocol": "TCP", "length": 56, "type": "Normal", "isMalicious": false}
+{"timestamp": 1763029092.790285, "src_ip": "127.0.0.1", "dest_ip": "127.0.0.1", "protocol": "TCP", "length": 44, "type": "Malware", "isMalicious": true}
+{"timestamp": 1763029092.852128, "src_ip": "127.0.0.1", "dest_ip": "127.0.0.1", "protocol": "TCP", "length": 56, "type": "Normal", "isMalicious": false}
+{"timestamp": 1763029092.852152, "src_ip": "127.0.0.1", "dest_ip": "127.0.0.1", "protocol": "TCP", "length": 44, "type": "Normal", "isMalicious": false}
